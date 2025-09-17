@@ -1,0 +1,46 @@
+Metadata-Version: 2.4
+Name: divplanner
+Version: 0.1.0
+Summary: Calculadora e gerador de diagramas PDF para divisórias Eucatex
+Author: DivPlanner
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: reportlab>=4.0.0
+Requires-Dist: pydantic>=2.8.0
+
+# DivPlanner
+
+Aplicativo de linha de comando para calcular paginação de divisórias Eucatex e gerar um PDF com o diagrama e lista de materiais (BOM).
+
+## Requisitos
+- Python 3.9+
+
+## Instalação (modo desenvolvimento)
+
+```cmd
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -e .
+```
+
+## Uso
+
+Exemplo básico: parede de 15m x 2,10m com 1 porta padrão Eucatex.
+
+```cmd
+divplanner --comprimento 15m --altura 2.10m --portas 1 --saida .\saida\div_15m_2_10m.pdf
+```
+
+- `--comprimento` aceita `m` ou `cm` (ex.: `15m`, `1500cm`).
+- `--altura` aceita `m` ou `cm` (padrão 2.10m). 
+- `--portas` número de portas (opcional, padrão 0). 
+- `--pos-portas` posições em metros a partir do início (ex.: `2.4,7.8`). 
+- `--saida` caminho do PDF de saída.
+
+## Observações
+- Painel padrão Eucatex: 120cm (largura) x 210cm (altura).
+- Porta padrão Eucatex: 82cm x 210cm com ferragens listadas.
+
+## Próximos passos
+- Suporte a janelas e recortes especiais.
+- Otimização de cortes e sobras.

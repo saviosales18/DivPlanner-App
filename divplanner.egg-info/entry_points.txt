@@ -1,0 +1,2 @@
+[console_scripts]
+divplanner = divplanner.main:main

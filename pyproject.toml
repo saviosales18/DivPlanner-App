@@ -1,0 +1,18 @@
+[project]
+name = "divplanner"
+version = "0.1.0"
+description = "Calculadora e gerador de diagramas PDF para divisórias Eucatex"
+readme = "README.md"
+authors = [{ name = "DivPlanner" }]
+requires-python = ">=3.9"
+dependencies = [
+  "reportlab>=4.0.0",
+  "pydantic>=2.8.0"
+]
+
+[project.scripts]
+divplanner = "divplanner.main:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
